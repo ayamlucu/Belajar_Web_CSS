@@ -1,0 +1,33 @@
+/* CSS untuk menu */
+.nav menu {
+    overflow: hidden;
+    background-color: #333;
+}
+.nav menu a {
+    float: left;
+    display: block;
+    color: #f2f2f2;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+.nav menu a:hover {
+    background-color: #ddd;
+    color: black;
+}
+.active {
+    background-color: rgb(67, 6, 211);
+    color: green;
+}
+
+/* CSS untuk konten */
+.columnA, .columnB, .columnC {
+    float: left;
+    width: 31%;
+    padding: 15px;
+    text-align:justify;
+}
+h2 {
+    color:green;
+    text-align:center;
+}
